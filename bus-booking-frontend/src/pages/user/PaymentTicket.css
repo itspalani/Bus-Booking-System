@@ -1,0 +1,111 @@
+
+.payment-ticket {
+  min-height: 100vh;
+  background: #f4f7fb;
+  padding: 30px;
+}
+
+.payment-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.payment-header h2 {
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.payment-header p {
+  color: #64748b;
+  margin-bottom: 0;
+}
+
+.payment-card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
+}
+
+.payment-card h5 {
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.payment-card .form-label {
+  font-weight: 600;
+}
+
+.payment-card .btn-primary {
+  background: #2563eb;
+  border: none;
+  padding: 10px 22px;
+}
+
+.payment-card .btn-primary:hover {
+  background: #1d4ed8;
+}
+
+.status-label {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.status-success {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.status-failed {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.status-pending {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.ticket-box {
+  border: 1px dashed #2563eb;
+  border-radius: 10px;
+  padding: 20px;
+  background: #f8fbff;
+}
+
+.ticket-box h6 {
+  color: #2563eb;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.ticket-box p {
+  margin-bottom: 8px;
+  color: #334155;
+}
+
+.ticket-box small {
+  color: #64748b;
+}
+
+@media (max-width: 768px) {
+  .payment-ticket {
+    padding: 15px;
+  }
+
+  .payment-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .payment-card {
+    padding: 16px;
+  }
+}

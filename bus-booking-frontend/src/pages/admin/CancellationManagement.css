@@ -1,0 +1,153 @@
+
+.cancellation-management {
+  width: 100%;
+  color: #263247;
+}
+
+.cancellation-management .cancellation-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.cancellation-management .cancellation-heading h2 {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.cancellation-management .cancellation-heading p {
+  color: #7b8494;
+  margin: 0;
+}
+
+.cancellation-management .cancellation-summary {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.cancellation-management .cancellation-summary-card {
+  background: #ffffff;
+  border: 1px solid #e8edf4;
+  border-radius: 12px;
+  padding: 22px;
+  box-shadow: 0 3px 12px rgba(30, 50, 80, 0.04);
+}
+
+.cancellation-management .cancellation-summary-card h6 {
+  color: #7b8494;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.cancellation-management .cancellation-summary-card h3 {
+  color: #24334b;
+  font-size: 27px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.cancellation-management .cancellation-table-card {
+  background: #ffffff;
+  border: 1px solid #e8edf4;
+  border-radius: 12px;
+  padding: 22px;
+  box-shadow: 0 3px 12px rgba(30, 50, 80, 0.04);
+}
+
+.cancellation-management .cancellation-table-card h5 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.cancellation-management .cancellation-table {
+  min-width: 1000px;
+  vertical-align: middle;
+}
+
+.cancellation-management .cancellation-table thead th {
+  background: #f5f7fb;
+  color: #566176;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 14px;
+  white-space: nowrap;
+}
+
+.cancellation-management .cancellation-table tbody td {
+  color: #46536a;
+  font-size: 13px;
+  padding: 14px;
+}
+
+.cancellation-management .cancellation-reason {
+  min-width: 150px;
+  max-width: 220px;
+  overflow-wrap: anywhere;
+}
+
+.cancellation-management .refund-status {
+  display: inline-block;
+  padding: 6px 11px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.cancellation-management .refund-completed {
+  color: #16834b;
+  background: #e5f7ed;
+}
+
+.cancellation-management .refund-pending {
+  color: #a66a00;
+  background: #fff3d8;
+}
+
+.cancellation-management .refund-na {
+  color: #64748b;
+  background: #edf1f5;
+}
+
+.cancellation-management .refund-default {
+  color: #c03939;
+  background: #fdeaea;
+}
+
+.cancellation-management .refund-select {
+  min-width: 130px;
+  font-size: 13px;
+}
+
+.cancellation-management .cancellation-message {
+  text-align: center;
+  color: #7b8494;
+  padding: 30px 10px;
+}
+
+@media (max-width: 1000px) {
+  .cancellation-management .cancellation-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 576px) {
+  .cancellation-management .cancellation-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .cancellation-management .cancellation-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .cancellation-management .cancellation-table-card {
+    padding: 15px;
+  }
+}

@@ -1,0 +1,498 @@
+
+/* ADMIN DASHBOARD MAIN */
+
+.admin-wrapper {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f4f6fa;
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 14px;
+  color: #263449;
+  letter-spacing: 0.2px;
+}
+
+/* SIDEBAR */
+
+.admin-sidebar {
+  width: 250px;
+  min-height: 100vh;
+  background: #172554;
+  color: white;
+  padding: 20px 15px;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+}
+
+.admin-logo {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  padding: 10px;
+  color: white;
+}
+
+.admin-sidebar hr {
+  border-color: #475569;
+  margin: 15px 0;
+}
+
+.admin-menu-title {
+  font-size: 11px;
+  font-weight: 700;
+  color: #a5b4fc;
+  padding: 10px;
+  letter-spacing: 1px;
+  margin-bottom: 5px;
+}
+
+/* Sidebar Menu */
+
+.admin-menu-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  margin-bottom: 6px;
+  border: none;
+  border-radius: 7px;
+  background: transparent;
+  color: #dbeafe;
+  text-align: left;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  transition: 0.2s;
+  cursor: pointer;
+}
+
+.admin-menu-item i {
+  font-size: 18px;
+  width: 22px;
+  text-align: center;
+}
+
+.admin-menu-item:hover {
+  background: #1e40af;
+  color: white;
+}
+
+.admin-menu-item.active {
+  background: #2563eb;
+  color: white;
+  font-weight: 600;
+}
+
+/* Logout Button */
+
+.admin-logout {
+  margin-top: auto;
+  padding: 12px;
+  border: none;
+  border-radius: 7px;
+  background: #dc2626;
+  color: white;
+  text-align: left;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.admin-logout i {
+  margin-right: 12px;
+}
+
+.admin-logout:hover {
+  background: #b91c1c;
+}
+
+/* TOP NAVBAR*/
+
+.admin-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.admin-topbar {
+  background: white;
+  padding: 18px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #e5e7eb;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.02);
+}
+
+.admin-topbar h5 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  color: #172554;
+}
+
+.admin-topbar span {
+  color: #475569;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* MAIN CONTENT*/
+
+.admin-content {
+  padding: 28px;
+}
+
+.admin-content h3 {
+  font-size: 25px;
+  font-weight: 700;
+  color: #172554;
+  margin-bottom: 10px;
+}
+
+.admin-content > p {
+  font-size: 14px;
+  font-weight: 400;
+  color: #64748b;
+  margin-bottom: 25px;
+}
+
+/* DASHBOARD CARDS */
+
+.admin-card {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  border: 1px solid #edf0f5;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+  transition: 0.2s ease;
+}
+
+.admin-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.admin-card p {
+  font-size: 14px;
+  font-weight: 500;
+  color: #64748b;
+  margin-bottom: 10px;
+}
+
+.admin-card h3 {
+  font-size: 29px;
+  font-weight: 700;
+  color: #172554;
+  margin: 0;
+}
+
+/* Card Icons */
+
+.admin-icon {
+  width: 55px;
+  height: 55px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 25px;
+}
+
+/*  WELCOME CARD */
+
+.admin-welcome {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  margin-top: 20px;
+  border: 1px solid #edf0f5;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+}
+
+.admin-welcome h5 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #172554;
+  margin-bottom: 10px;
+}
+
+.admin-welcome p {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #64748b;
+}
+
+/*  RESPONSIVE DESIGN*/
+
+@media (max-width: 992px) {
+
+  .admin-sidebar {
+    width: 220px;
+  }
+
+  .admin-content {
+    padding: 20px;
+  }
+
+}
+
+@media (max-width: 768px) {
+
+  .admin-sidebar {
+    width: 190px;
+  }
+
+  .admin-menu-item {
+    font-size: 12px;
+    gap: 8px;
+  }
+
+  .admin-content h3 {
+    font-size: 22px;
+  }
+
+  .admin-card {
+    padding: 20px;
+  }
+
+}
+
+@media (max-width: 576px) {
+
+  .admin-wrapper {
+    flex-direction: column;
+  }
+
+  .admin-sidebar {
+    width: 100%;
+    min-height: auto;
+  }
+
+  .admin-logo {
+    text-align: center;
+  }
+
+  .admin-logout {
+    margin-top: 15px;
+  }
+
+  .admin-topbar {
+    padding: 15px;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  .admin-topbar h5 {
+    font-size: 18px;
+  }
+
+  .admin-content {
+    padding: 15px;
+  }
+
+  .admin-content h3 {
+    font-size: 21px;
+  }
+
+  .admin-card h3 {
+    font-size: 25px;
+  }
+
+}
+
+
+
+/* Refresh button - Right side alignment */
+
+.admin-welcome {
+  position: relative;
+}
+
+.admin-welcome .btn {
+  position: absolute;
+  top: 25px;
+  right: 25px;
+}
+
+/* Small screen adjustment */
+@media (max-width: 576px) {
+  .admin-welcome .btn {
+    position: static;
+    margin-top: 10px;
+  }
+}
+
+
+
+/*   SCHEDULE MANAGEMENT */
+
+.schedule-management {
+  width: 100%;
+  min-width: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.schedule-management .schedule-heading h3 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #172554;
+  margin-bottom: 8px;
+}
+
+.schedule-management .schedule-heading p {
+  color: #64748b;
+  margin-bottom: 22px;
+}
+
+.schedule-management .schedule-form-card,
+.schedule-management .schedule-table-card {
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.schedule-management .card-header {
+  padding: 16px 20px;
+  border-bottom: 1px solid #edf0f5;
+}
+
+.schedule-management .card-header h5 {
+  color: #172554;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.schedule-management .form-label {
+  color: #334155;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.schedule-management .form-control,
+.schedule-management .form-select {
+  min-height: 42px;
+  border-radius: 7px;
+  font-size: 14px;
+}
+
+.schedule-management .btn {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.schedule-management table {
+  font-size: 13px;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+
+.schedule-management table th {
+  color: #334155;
+  font-weight: 700;
+  padding: 14px;
+}
+
+.schedule-management table td {
+  color: #475569;
+  padding: 13px;
+}
+
+@media (max-width: 576px) {
+  .schedule-management .card-body {
+    padding: 12px;
+  }
+
+  .schedule-management .schedule-heading h3 {
+    font-size: 21px;
+  }
+}
+
+
+
+/* SEAT MANAGEMENT */
+
+.seat-management {
+  width: 100%;
+  min-width: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.seat-management .seat-heading h3 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #172554;
+  margin-bottom: 8px;
+}
+
+.seat-management .seat-heading p {
+  color: #64748b;
+  margin-bottom: 22px;
+}
+
+.seat-management .seat-form-card,
+.seat-management .seat-table-card {
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.seat-management .card-header {
+  padding: 16px 20px;
+  border-bottom: 1px solid #edf0f5;
+}
+
+.seat-management .card-header h5 {
+  font-size: 17px;
+  font-weight: 700;
+  color: #172554;
+}
+
+.seat-management .form-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.seat-management .form-control,
+.seat-management .form-select {
+  min-height: 42px;
+  padding: 10px 12px;
+  border-radius: 7px;
+  font-size: 14px;
+}
+
+.seat-management .btn {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.seat-management table {
+  font-size: 13px;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+
+.seat-management table th {
+  color: #334155;
+  font-weight: 700;
+  padding: 14px;
+}
+
+.seat-management table td {
+  color: #475569;
+  padding: 13px;
+}
+
+@media (max-width: 576px) {
+  .seat-management .card-body {
+    padding: 12px;
+  }
+
+  .seat-management .seat-heading h3 {
+    font-size: 21px;
+  }
+}

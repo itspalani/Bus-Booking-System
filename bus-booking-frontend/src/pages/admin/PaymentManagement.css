@@ -1,0 +1,138 @@
+
+.payment-management {
+  width: 100%;
+  color: #263247;
+}
+
+.payment-management .payment-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.payment-management .payment-heading h2 {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.payment-management .payment-heading p {
+  color: #7b8494;
+  margin: 0;
+}
+
+.payment-management .payment-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.payment-management .payment-summary-card {
+  background: #ffffff;
+  border: 1px solid #e8edf4;
+  border-radius: 12px;
+  padding: 22px;
+  box-shadow: 0 3px 12px rgba(30, 50, 80, 0.04);
+}
+
+.payment-management .payment-summary-card h6 {
+  color: #7b8494;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.payment-management .payment-summary-card h3 {
+  color: #24334b;
+  font-size: 25px;
+  font-weight: 700;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.payment-management .payment-table-card {
+  background: #ffffff;
+  border: 1px solid #e8edf4;
+  border-radius: 12px;
+  padding: 22px;
+  box-shadow: 0 3px 12px rgba(30, 50, 80, 0.04);
+}
+
+.payment-management .payment-table-card h5 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.payment-management .payment-table {
+  min-width: 900px;
+  vertical-align: middle;
+}
+
+.payment-management .payment-table thead th {
+  background: #f5f7fb;
+  color: #566176;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 14px;
+  white-space: nowrap;
+}
+
+.payment-management .payment-table tbody td {
+  color: #46536a;
+  font-size: 13px;
+  padding: 14px;
+  white-space: nowrap;
+}
+
+.payment-management .payment-status {
+  display: inline-block;
+  padding: 6px 11px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.payment-management .payment-success {
+  color: #16834b;
+  background: #e5f7ed;
+}
+
+.payment-management .payment-failed {
+  color: #c03939;
+  background: #fdeaea;
+}
+
+.payment-management .payment-pending {
+  color: #a66a00;
+  background: #fff3d8;
+}
+
+.payment-management .payment-message {
+  text-align: center;
+  color: #7b8494;
+  padding: 30px 10px;
+}
+
+@media (max-width: 768px) {
+  .payment-management .payment-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .payment-management .payment-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .payment-management .payment-table-card {
+    padding: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .payment-management .payment-summary {
+    grid-template-columns: 1fr;
+  }
+}

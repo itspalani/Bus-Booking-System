@@ -1,0 +1,131 @@
+
+.booking-management {
+  width: 100%;
+  color: #263247;
+}
+
+.booking-management .booking-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.booking-management .booking-heading h2 {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.booking-management .booking-heading p {
+  color: #7b8494;
+  margin: 0;
+}
+
+.booking-management .booking-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.booking-management .booking-summary-card {
+  background: #ffffff;
+  border: 1px solid #e8edf4;
+  border-radius: 12px;
+  padding: 22px;
+  box-shadow: 0 3px 12px rgba(30, 50, 80, 0.04);
+}
+
+.booking-management .booking-summary-card h6 {
+  color: #7b8494;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.booking-management .booking-summary-card h3 {
+  color: #24334b;
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.booking-management .booking-table-card {
+  background: #ffffff;
+  border: 1px solid #e8edf4;
+  border-radius: 12px;
+  padding: 22px;
+  box-shadow: 0 3px 12px rgba(30, 50, 80, 0.04);
+}
+
+.booking-management .booking-table-card h5 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.booking-management .booking-table {
+  min-width: 1100px;
+  vertical-align: middle;
+}
+
+.booking-management .booking-table thead th {
+  background: #f5f7fb;
+  color: #566176;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 14px;
+  white-space: nowrap;
+}
+
+.booking-management .booking-table tbody td {
+  color: #46536a;
+  font-size: 13px;
+  padding: 14px;
+  white-space: nowrap;
+}
+
+.booking-management .booking-status {
+  display: inline-block;
+  padding: 6px 11px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.booking-management .booking-status-confirmed {
+  color: #16834b;
+  background: #e5f7ed;
+}
+
+.booking-management .booking-status-cancelled {
+  color: #c03939;
+  background: #fdeaea;
+}
+
+.booking-management .booking-status-pending {
+  color: #a66a00;
+  background: #fff3d8;
+}
+
+.booking-management .booking-message {
+  text-align: center;
+  color: #7b8494;
+  padding: 30px 10px;
+}
+
+@media (max-width: 768px) {
+  .booking-management .booking-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-management .booking-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .booking-management .booking-table-card {
+    padding: 15px;
+  }
+}
